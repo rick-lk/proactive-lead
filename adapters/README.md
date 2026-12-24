@@ -26,7 +26,7 @@ cp -r skills/proactive-lead ~/.dsh/skills/
 ```
 之后所有会话的 skill 目录都会出现 `proactive-lead`，代理在"要列需用户清单/新会话资产感知/审计"场景自动匹配加载。
 
-**机制级路径（路线图，Phase 2）**：本地 host bundle，用 `ctx.systemPrompt.section()` 把宪章恒常注入每个会话（无法被遗忘、无需代理主动加载），并用 Config（cordis.patch.yml）提供开关与自定义文案；`tools/pre-execute` 拦截"未扫描就升级"的 ask_user_question。参考 DSH `dsh-doc` skill 的 `plugin-development.md` / `practices.md`。
+**机制级路径（已建成，`dsh-bundle/proactive-lead-core/`）**：host bundle 用 `ctx.systemPrompt.section()` 把宪章恒常注入每个会话（order=550，PLAN_POLICY 与 TEAM_POLICY 之间的策略带），并注册原生工具 `capability_scan` + `agency_audit`。安装：`plugin_manager install_bundle target=<bundle目录绝对路径>`，或 GUI **Plugins > Add plugin**。注意：bundle 为 pnpm 链接安装，裸 `@deepseek-ai/*` 导入不可用——index.js 在运行时从 DSH 安装根动态解析 `defineTool`（已验证 applied + 工具注册）。
 
 ## Antigravity
 

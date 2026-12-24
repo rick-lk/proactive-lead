@@ -21,6 +21,7 @@ A real incident: an agent declared "cost is a matter of life and death" while ha
 | **宪章 Charter** | `charter/CHARTER.zh.md` / `.en.md` / `AGENTS.snippet.md` | 7 条主动性硬规则，注入系统提示词或 AGENTS.md |
 | **能力扫描 Capability Scan** | `tools/capability-scan.js` | 活体盘点：控制器脚本/浏览器登录态(CDP)/凭据存在性/定时任务/skills → 新鲜能力索引，杀死过时文档 |
 | **甩锅审计 Agency Audit** | `tools/agency-audit.js` | 解码 DSH 会话日志（多帧 zstd），量化"需用户"话术密度、有无尝试证据、思考深度、错误时间线 → CLEAN/MINOR/SYSTEMIC 判级 |
+| **DSH 机制级 bundle** | `dsh-bundle/proactive-lead-core/` | 宪章恒常注入每个会话系统提示词 + 原生 `capability_scan`/`agency_audit` 工具（不依赖代理自觉加载 skill） |
 
 ## 快速开始（Quickstart）
 

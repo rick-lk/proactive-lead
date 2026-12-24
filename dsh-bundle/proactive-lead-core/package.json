@@ -1,0 +1,25 @@
+{
+  "name": "@local/proactive-lead-core",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Capability-first agency for every session: Proactive Lead charter injection + capability_scan + agency_audit tools.",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

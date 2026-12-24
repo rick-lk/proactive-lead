@@ -1,0 +1,4 @@
+- insert:
+    - id: proactive-lead-core
+      name: '@local/proactive-lead-core'
+      config: {}
