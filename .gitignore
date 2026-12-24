@@ -1,0 +1,6 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+# audit outputs may contain session content — never commit
+audit-output/
