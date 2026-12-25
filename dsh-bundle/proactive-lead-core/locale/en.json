@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Proactive lead core",
-    "description": "Capability-first agency for every session. Injects the Proactive Lead charter (7 rules: capability-first, escalation whitelist, budgeted autonomy, help as last resort, narrative discipline, lessons to files, read before write) into the system prompt, and provides two tools: capability_scan (live inventory of controllers, browser profiles, CDP login states, credential presence, schedules) and agency_audit (quantifies blame-shifting in DSH session logs with CLEAN/MINOR/SYSTEMIC verdicts). Run capability_scan before listing any work for the user."
+    "description": "Capability-first agency for every session. Injects the Proactive Lead charter (9 rules: capability-first, impossibility test before escalation, budgeted autonomy, help as last resort, narrative discipline, lessons to files, read before write, counter-bias creation dropping female-frequency mystery-driven main plots, two-level moral economy + character continuity + emotional ranking) into the system prompt, and provides two tools: capability_scan (live inventory of controllers, browser profiles, CDP login states, credential presence, schedules) and agency_audit (quantifies blame-shifting in DSH session logs with CLEAN/MINOR/SYSTEMIC verdicts). Run capability_scan before listing any work for the user."
   }
 }
